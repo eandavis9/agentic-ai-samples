@@ -7,6 +7,6 @@
     "AZURE_OPENAI_ENDPOINT": "https://<your-resource-name>.openai.azure.com",
     "AZURE_OPENAI_DEPLOYMENT": "gpt-4o-mini",
     "TASKHUB_NAME": "default",
-    "OPENAI_KEY": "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"
+    "OPENAI_KEY": "your key here"
   }
 }
